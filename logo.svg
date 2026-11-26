@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 420">
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="40" y1="300" x2="360" y2="60">
+      <stop offset="0" stop-color="#7b2fbe"/>
+      <stop offset=".55" stop-color="#d6307f"/>
+      <stop offset="1" stop-color="#ff8a3d"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(60 0) scale(1.4)">
+    <path d="M150.6 57.6 A66 66 0 1 0 150.6 142.4" fill="none" stroke="url(#g)" stroke-width="24"/>
+    <path d="M141 62 A56 56 0 1 0 141 138" fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="3"/>
+    <path d="M46 100 H68 L74 86 L84 118 L96 72 L108 118 L120 84 L128 100 H140" fill="none" stroke="url(#g)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <ellipse cx="138" cy="128" rx="14" ry="10.5" transform="rotate(-20 138 128)" fill="url(#g)"/>
+    <rect x="148" y="68" width="6" height="60" rx="2" fill="url(#g)"/>
+    <path d="M154 68 q22 8 22 30 q0 12 -8 20 q4 -14 -14 -24z" fill="url(#g)"/>
+  </g>
+  <text x="200" y="345" text-anchor="middle" font-family="Poppins,Inter,Segoe UI,Arial,sans-serif" font-weight="700" font-size="62" fill="url(#g)">CrowdTune</text>
+  <text x="200" y="388" text-anchor="middle" font-family="Poppins,Inter,Segoe UI,Arial,sans-serif" font-size="17" letter-spacing="3" fill="url(#g)">COMMUNITY MUSIC PLATFORM</text>
+</svg>

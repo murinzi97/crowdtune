@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b0710">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<title>CrowdTune</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <main id="view"></main>
+  <div id="mini"></div>
+  <nav id="nav">
+    <button data-a="tab" data-t="home" aria-label="Home"></button>
+    <button data-a="tab" data-t="search" aria-label="Search"></button>
+    <button data-a="tab" data-t="discover" aria-label="Discover"></button>
+    <button data-a="tab" data-t="chats" aria-label="Chats"></button>
+    <button data-a="tab" data-t="profile" aria-label="Profile"></button>
+  </nav>
+  <section id="full"></section>
+  <div id="sheet"></div>
+  <div id="toast"></div>
+  <div id="splash"><img src="logo.svg" alt="CrowdTune"></div>
+</div>
+<audio id="audio" preload="auto" playsinline></audio>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.112.3/dist/umd/supabase.js"></script>
+<script>window.supabase || document.write('<script src="https://unpkg.com/@supabase/supabase-js@2.112.3/dist/umd/supabase.js"><\/script>')</script>
+<script src="app.js"></script>
+</body>
+</html>
